@@ -24,5 +24,5 @@ ninja
 ```
 and for the program:
 ```cmd
-g++ main.cpp -o main.exe -static-libgcc -static-libstdc++ -lNativeWebView
+g++ main.cpp src/NativeWebView.cpp -o main.exe -static-libgcc -static-libstdc++ -lNativeWebView
 ```
